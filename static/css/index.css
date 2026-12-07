@@ -751,3 +751,192 @@ a:focus {
 
 
 
+
+/* ===== Collision Rendering page additions ===== */
+.project-logo {
+  display: block;
+  max-height: 150px;
+  width: auto;
+  margin: 0 auto 1rem;
+}
+
+.publication-title {
+  margin-bottom: 0.75rem !important;
+}
+
+.publication-subtitle {
+  color: var(--text-secondary) !important;
+  font-weight: 500;
+  line-height: 1.4 !important;
+  margin-bottom: 2rem !important;
+}
+
+.publication-venue {
+  display: table;
+  margin: 1rem auto 0.25rem;
+}
+
+.publication-authors .eql-cntrb {
+  display: block;
+}
+
+.publication-links {
+  margin-top: 1.5rem;
+}
+
+
+/* Section headings centered so the accent underline lines up */
+.section .container > .title.is-3 {
+  text-align: center;
+}
+
+.section .title.is-4 {
+  font-weight: 700;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.figure {
+  margin: 1.5rem 0 0.5rem;
+}
+.figure img,
+.section .column img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.figure-caption {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0.5rem 0 1.5rem;
+  text-align: center;
+}
+
+.tldr {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin: 1.5rem auto 1rem;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--primary-color);
+  background: var(--background-secondary);
+  border-radius: 0 8px 8px 0;
+}
+
+.tag-green, .tag-blue, .tag-yellow {
+  font-weight: 600;
+  padding: 0 0.3em;
+  border-radius: 4px;
+}
+.tag-green  { background: #dcfce7; color: #166534; }
+.tag-blue   { background: #dbeafe; color: #1e40af; }
+.tag-yellow { background: #fef9c3; color: #854d0e; }
+
+.results-table {
+  background: transparent;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem !important;
+}
+.results-table caption {
+  caption-side: bottom;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  padding-top: 0.5rem;
+}
+.results-table th,
+.results-table td {
+  text-align: center !important;
+}
+.results-table th:first-child,
+.results-table td:first-child {
+  text-align: left !important;
+}
+.results-table tr.is-ours {
+  background: #eff6ff;
+}
+
+.result-video {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+/* ===== 3D trajectory viewer ===== */
+#scene-viewer .viewer-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+#scene-viewer .buttons { margin-bottom: 0; }
+#scene-viewer .buttons .button { margin-bottom: 0; }
+#scene-viewer .button.is-active {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #fff;
+}
+#scene-viewer .viewer-canvas {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f3f5f8;
+  border: 1px solid var(--border-color);
+  touch-action: none;
+}
+#scene-viewer .viewer-canvas canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+#scene-viewer .viewer-status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  pointer-events: none;
+}
+#scene-viewer .viewer-status[hidden] { display: none; }
+@media screen and (max-width: 768px) {
+  #scene-viewer .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+  #scene-viewer .buttons .button {
+    width: auto !important;
+    flex: 1 1 auto;
+    margin: 0.15rem !important;
+    padding: 0.4rem 0.6rem !important;
+    font-size: 0.8rem !important;
+  }
+}
+
+/* ===== Title with logo between the words (matches logo.pptx) ===== */
+.publication-title.logo-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  font-family: 'Space Grotesk', 'Inter', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: clamp(1.6rem, 6vw, 3.4rem) !important;
+  letter-spacing: -0.01em;
+  color: #000 !important;
+  white-space: nowrap;
+}
+.logo-title .title-logo {
+  height: 2.1em;
+  width: auto;
+  margin: 0 -0.05em;
+  flex: none;
+}

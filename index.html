@@ -3,306 +3,148 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
+
   <!-- Primary Meta Tags -->
-  <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
-  <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
+  <meta name="title" content="Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields">
+  <meta name="description" content="Collision Rendering turns the rendering pipeline of a sparse voxel radiance field into a GPU collision checker with a provable bound on collision probability, plus a differentiable collision cost for trajectory optimization.">
+  <meta name="keywords" content="collision avoidance, motion planning, path planning, radiance fields, sparse voxel radiance fields, collision checking, trajectory optimization, robotics">
+  <meta name="author" content="Byoungkwon Yoon, Han Gyeom Lee, Hojun Lee, Yuseop Sim, Daniel Sungwoo Bae, Martin Byung-Guk Jun">
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
-  
-  <!-- Open Graph / Facebook -->
+
+  <!-- Open Graph -->
   <meta property="og:type" content="article">
-  <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
-  <meta property="og:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
-  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta property="og:site_name" content="Purdue University">
+  <meta property="og:title" content="Collision Rendering">
+  <meta property="og:description" content="GPU-accelerated trajectory planning on sparse voxel radiance fields with risk-bounded collision checking.">
+  <meta property="og:url" content="https://purduelamm.github.io/CollisionRendering_page/">
+  <meta property="og:image" content="https://purduelamm.github.io/CollisionRendering_page/static/images/social_preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
-  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
-  <meta property="article:author" content="FIRST_AUTHOR_NAME">
+  <meta property="og:image:alt" content="Collision Rendering framework overview">
   <meta property="article:section" content="Research">
-  <meta property="article:tag" content="KEYWORD1">
-  <meta property="article:tag" content="KEYWORD2">
+  <meta property="article:tag" content="Collision avoidance">
+  <meta property="article:tag" content="Motion and path planning">
+  <meta property="article:tag" content="Radiance fields">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
-  <!-- TODO: Same as paper title above -->
-  <meta name="twitter:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Same as social preview image above -->
-  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
+  <meta name="twitter:title" content="Collision Rendering">
+  <meta name="twitter:description" content="GPU-accelerated trajectory planning on sparse voxel radiance fields with risk-bounded collision checking.">
+  <meta name="twitter:image" content="https://purduelamm.github.io/CollisionRendering_page/static/images/social_preview.png">
+  <meta name="twitter:image:alt" content="Collision Rendering framework overview">
 
-  <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PAPER_TITLE">
-  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
-  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
-  <meta name="citation_publication_date" content="2024">
-  <meta name="citation_conference_title" content="CONFERENCE_NAME">
-  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
-  
-  <!-- Additional SEO -->
+  <!-- Academic metadata -->
+  <meta name="citation_title" content="Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields with Risk-Bounded Collision Checking">
+  <meta name="citation_author" content="Yoon, Byoungkwon">
+  <meta name="citation_author" content="Lee, Han Gyeom">
+  <meta name="citation_author" content="Lee, Hojun">
+  <meta name="citation_author" content="Sim, Yuseop">
+  <meta name="citation_author" content="Bae, Daniel Sungwoo">
+  <meta name="citation_author" content="Jun, Martin Byung-Guk">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.31658">
+  <meta name="citation_arxiv_id" content="2611.31658">
+
   <meta name="theme-color" content="#2563eb">
-  <meta name="msapplication-TileColor" content="#2563eb">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  
-  <!-- Preconnect for performance -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
 
+  <title>Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields</title>
 
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
-  
-  <!-- Favicon and App Icons -->
   <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/favicon.ico">
-  
-  <!-- Critical CSS - Load synchronously -->
+  <link rel="apple-touch-icon" href="static/images/apple-touch-icon.png">
+
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/index.css">
-  
-  <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  
-  <!-- Fallback for browsers that don't support preload -->
   <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   </noscript>
-  
-  <!-- Fonts - Optimized loading -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Defer non-critical JavaScript -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
   <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
   <script defer src="static/js/fontawesome.all.min.js"></script>
   <script defer src="static/js/bulma-carousel.min.js"></script>
   <script defer src="static/js/bulma-slider.min.js"></script>
   <script defer src="static/js/index.js"></script>
-  
-  <!-- Structured Data for Academic Papers -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="static/js/scene_viewer.js"></script>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
-    "headline": "PAPER_TITLE",
-    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
+    "headline": "Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields with Risk-Bounded Collision Checking",
+    "description": "A trajectory planning framework on sparse voxel radiance fields that uses the rendering pipeline as a GPU collision checker with a provable upper bound on directional collision probability, and as a differentiable collision cost.",
     "author": [
-      {
-        "@type": "Person",
-        "name": "FIRST_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "SECOND_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      }
+      {"@type": "Person", "name": "Byoungkwon Yoon", "affiliation": {"@type": "Organization", "name": "Purdue University"}},
+      {"@type": "Person", "name": "Han Gyeom Lee", "affiliation": {"@type": "Organization", "name": "Purdue University"}},
+      {"@type": "Person", "name": "Hojun Lee", "affiliation": {"@type": "Organization", "name": "Purdue University"}},
+      {"@type": "Person", "name": "Yuseop Sim", "affiliation": {"@type": "Organization", "name": "Purdue University"}},
+      {"@type": "Person", "name": "Daniel Sungwoo Bae", "affiliation": {"@type": "Organization", "name": "Purdue University"}},
+      {"@type": "Person", "name": "Martin Byung-Guk Jun", "affiliation": {"@type": "Organization", "name": "Purdue University"}}
     ],
-    "datePublished": "2024-01-01",
-    "publisher": {
-      "@type": "Organization",
-      "name": "CONFERENCE_OR_JOURNAL_NAME"
-    },
-    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
-    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
-    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
-    "abstract": "FULL_ABSTRACT_TEXT_HERE",
-    "citation": "BIBTEX_CITATION_HERE",
-    "isAccessibleForFree": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "mainEntity": {
-      "@type": "WebPage",
-      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "RESEARCH_AREA_1"
-      },
-      {
-        "@type": "Thing", 
-        "name": "RESEARCH_AREA_2"
-      }
-    ]
-  }
-  </script>
-  
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "INSTITUTION_OR_LAB_NAME",
-    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
-    ]
+    "url": "https://purduelamm.github.io/CollisionRendering_page/",
+    "image": "https://purduelamm.github.io/CollisionRendering_page/static/images/social_preview.png",
+    "keywords": ["Collision avoidance", "Motion and path planning", "Radiance fields"],
+    "isAccessibleForFree": true
   }
   </script>
 </head>
 <body>
 
-
-  <!-- Scroll to Top Button -->
   <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
-    </div>
-  </div>
-
   <main id="main-content">
+
+  <!-- ============ Hero ============ -->
   <section class="hero">
     <div class="hero-body">
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
+            <h1 class="title is-1 publication-title logo-title" aria-label="Collision Rendering">
+              <span>Collision</span><img src="static/images/logo.png" alt="" class="title-logo"><span>Rendering</span>
+            </h1>
+            <h2 class="subtitle is-4 publication-subtitle">GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields with Risk-Bounded Collision Checking</h2>
+
             <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
-                  </div>
+              <span class="author-block">Byoungkwon Yoon,</span>
+              <span class="author-block">Han Gyeom Lee,</span>
+              <span class="author-block">Hojun Lee,</span>
+              <span class="author-block">Yuseop Sim,</span>
+              <span class="author-block">Daniel Sungwoo Bae,</span>
+              <span class="author-block">Martin Byung-Guk Jun<sup>&dagger;</sup></span>
+            </div>
 
-                  <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
-                  </div>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">School of Mechanical Engineering, Purdue University</span>
+              <span class="eql-cntrb"><small><sup>&dagger;</sup>Corresponding author</small></span>
+            </div>
 
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID -->
-                      <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
-                    <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-
-                  <!-- TODO: Replace with your GitHub repository URL -->
-                  <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-                <!-- TODO: Update with your arXiv paper ID -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/2611.31658" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="ai ai-arxiv"></i></span>
                   <span>arXiv</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://github.com/dbss1126/Collision_Rendering_public" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fab fa-github"></i></span>
+                  <span>Code</span>
                 </a>
               </span>
             </div>
@@ -310,167 +152,296 @@
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
-      <!-- TODO: Replace with your video description -->
-      <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
-
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <!-- TODO: Replace with your paper abstract -->
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
-          </p>
-        </div>
+  <!-- ============ Teaser ============ -->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <figure class="figure">
+          <img src="static/images/ov_export.webp" alt="Collision Rendering framework overview" width="1600" height="655">
+        </figure>
+        <p class="tldr">
+          <strong>TL;DR</strong> The rendering pipeline of a sparse voxel radiance field already computes how much matter lies along each ray.
+          Collision Rendering reads that as a <strong>provable upper bound on collision probability</strong>, which gives planners
+          <strong>millisecond collision checking</strong> and a differentiable collision cost directly on the learned scene, with no auxiliary map.
+        </p>
+        <p class="figure-caption">
+          A spherical camera sits at each collision sphere of the robot.
+          The <span class="tag-green">collision checker</span> bounds the sphere's collision probability from the rendered opacity image.
+          The <span class="tag-blue">gradient module</span> turns the same opacity images into a collision cost and its gradient.
+          The <span class="tag-yellow">optimizer</span> uses that gradient to push the trajectory away from obstacles.
+        </p>
       </div>
     </div>
-  </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
-
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
+  <!-- ============ Abstract ============ -->
+  <section class="section hero is-light">
+    <div class="container is-max-desktop">
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Although radiance fields provide detailed scene representations for robotics, they remain underexplored for trajectory planning, without a widely agreed-upon way to translate learned spatial primitives into reliable collision criteria. To bridge this gap, we introduce Collision Rendering, the first trajectory planning framework on sparse voxel radiance fields (SVR), which supports GPU-accelerated, risk-bounded collision checking and a differentiable collision cost. Our key insight is that the structured volumetric density of SVR allows its rendering pipeline to serve as a fast numerical approximator of collision probability. We approximate the robot with collision spheres and place a coinciding spherical camera at each sphere. Under a probabilistic collision model, we derive an upper bound on each sphere's maximum directional collision probability from the camera's rendering pipeline. Evaluating this bound on the GPU yields a modular collision checker that integrates with established sampling-based planners without an auxiliary geometric map or changes to the learned representation. We further compute a collision cost and its gradients from rendered opacities through the same pipeline, extending the framework to trajectory optimization. Experiments demonstrate millisecond collision checking time on a consumer-grade GPU and collision-free trajectories in all queries, outperforming other radiance field-based planners.
+            </p>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
-<!-- End youtube video -->
+  </section>
 
+  <!-- ============ Method ============ -->
+  <section class="section" id="method">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Method</h2>
 
-<!-- Video carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
-          </video>
-        </div>
+      <h3 class="title is-4">Render collisions instead of meshing them</h3>
+      <div class="content has-text-justified">
+        <p>
+          Radiance fields are built to render images, and planners need a yes-or-no answer about collisions.
+          Instead of converting the scene into a mesh, point cloud, or occupancy map, we ask the radiance field directly.
+          The robot is approximated by collision spheres, and a spherical camera is placed at the center of each sphere.
+          Each camera renders a spherical <em>opacity image</em>, where each pixel stores how much density a ray meets before it leaves the sphere.
+          Under a probabilistic collision model that links transmittance to collision, that image is a direct reading of how likely the sphere is to touch matter in each direction.
+        </p>
       </div>
-    </div>
-  </div>
-</section>
-<!-- End video carousel -->
+      <figure class="figure">
+        <img src="static/images/opacity_strip.webp" alt="Four equirectangular opacity images rendered by a spherical camera" loading="lazy">
+        <figcaption class="figure-caption">
+          Opacity images rendered by the spherical camera of one collision sphere at four configurations.
+          Bright pixels are directions where the sphere's volume contains density.
+        </figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="static/images/transmittance.webp" alt="Rendering, sparse voxel field, and transmittance-collision assumption in a two-voxel scene" loading="lazy">
+        <figcaption class="figure-caption">
+          Rendering on a sparse voxel field and the transmittance–collision assumption, illustrated in a two-voxel scene.
+        </figcaption>
+      </figure>
 
+      <h3 class="title is-4">A bound, not just an estimate</h3>
+      <div class="content has-text-justified">
+        <p>
+          A rendered image samples each ray at finitely many points and covers each direction with a finite number of pixels, so a naive reading could miss thin obstacles.
+          We close both gaps.
+          A <strong>per-ray term</strong> bounds the quadrature error with a Lipschitz constant of the density along the ray.
+          An <strong>angular term</strong> bounds what can hide inside the cone between neighboring pixel rays.
+          Adding both to the rendered value gives an upper bound on each sphere's maximum directional collision probability, which the checker compares with a user-chosen risk threshold.
+          The guarantee holds for each sampled configuration, per sphere and per direction, with respect to the learned density field.
+        </p>
+      </div>
+      <figure class="figure">
+        <img src="static/images/ray_radial_ub.webp" alt="Per-ray and angular error terms of the collision bound" loading="lazy">
+        <figcaption class="figure-caption">
+          The two error terms of the bound. (a) Per-ray quadrature error using the ray Lipschitz constant. (b) Angular error over a cone around each pixel ray, evaluated by radial shell.
+        </figcaption>
+      </figure>
 
+      <h3 class="title is-4">The same pipeline gives a differentiable cost</h3>
+      <div class="content has-text-justified">
+        <p>
+          Because the opacity image comes from a differentiable renderer, we can also differentiate it with respect to the robot configuration.
+          The gradient module turns rendered pixel opacities into a collision cost and its gradient, which combines with arbitrary task costs in trajectory optimization.
+          The planner first finds a path with sampling-based search, then refines it with the gradient, and the checker verifies every accepted step.
+        </p>
+      </div>
 
+      <h3 class="title is-4">Planning, step by step</h3>
+      <div class="content has-text-justified">
+        <p>
+          The video replays one logged planning query in the Stonehenge scene.
+          In the first part, A* checks its candidate path one sphere at a time.
+          Each query shows the rendered opacity and its upper bound. The box turns green with an O when the maximum of the bound stays at or below the threshold, and red with an X when it exceeds it.
+          Queries far from any geometry are resolved by an empty-space prefilter without rendering, and these are fast-forwarded.
+          In the second part, the B-spline optimizer pushes the trajectory away from the stones and halves any step that the checker rejects.
+        </p>
+      </div>
+      <figure class="figure">
+        <video class="result-video" poster="static/videos/planning_steps_poster.jpg" muted playsinline controls preload="metadata">
+          <source src="static/videos/planning_steps.mp4" type="video/mp4">
+        </video>
+        <figcaption class="figure-caption">
+          A* with risk-bounded collision queries, followed by B-spline trajectory optimization (sphere radius 0.05 m, threshold τ = 0.01).
+          Opacity images are 360° equirectangular views from the sphere center on a log color scale, and the cyan outline marks pixels above τ.
+          In several queries the raw opacity stays below τ and only the bound exceeds it.
+        </figcaption>
+      </figure>
 
-
-
-<!-- Paper poster -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
+      <h3 class="title is-4">Contributions</h3>
+      <div class="content">
+        <ol>
+          <li>A modular, GPU-accelerated collision checker that operates directly on a trained sparse voxel radiance field and provides a provable upper bound on the per-direction collision probability. Any configuration-based planner can use it.</li>
+          <li>A gradient module that differentiates a rendered collision cost with respect to robot configurations through the same GPU rendering pipeline.</li>
+          <li>A trajectory planning framework built on these two modules, which combines sampling-based search with gradient-based refinement and is validated in simulated and real-world environments.</li>
+        </ol>
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
+  <!-- ============ Results ============ -->
+  <section class="section hero is-light" id="results">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Results</h2>
 
+      <!-- Checker conservativeness -->
+      <h3 class="title is-4">Zero missed collisions with the fewest false alarms</h3>
+      <div class="columns is-vcentered">
+        <div class="column is-half">
+          <img src="static/images/FNRFPR.webp" alt="False-negative rate versus false-positive rate for each collision checker" loading="lazy">
+        </div>
+        <div class="column is-half content has-text-justified">
+          <p>
+            On a dense grid of configurations labeled against the ground-truth mesh, our checker reaches
+            <strong>0.000% false-negative rate at 4.640% false-positive rate</strong>.
+            Baselines that also reach zero observed FNR reject
+            <strong>11.4–12.9%</strong> of free configurations to get there.
+          </p>
+        </div>
+      </div>
 
-<!--BibTex citation -->
+      <!-- Mobile robot planning -->
+      <h3 class="title is-4">Collision-free in every query, with no map preprocessing</h3>
+      <figure class="figure" id="scene-viewer">
+        <div class="viewer-toolbar">
+          <div class="buttons has-addons viewer-tabs">
+            <button class="button is-small is-active" data-scene="forest">Forest</button>
+            <button class="button is-small" data-scene="stonehenge">Stonehenge</button>
+            <button class="button is-small" data-scene="statues">Statues</button>
+            <button class="button is-small" data-scene="pavilion">Pavilion</button>
+          </div>
+          <div class="buttons viewer-actions">
+            <button class="button is-small" data-action="xray" title="Make the scene see-through">See-through</button>
+            <button class="button is-small" data-action="reset" title="Reset the camera">Reset view</button>
+          </div>
+        </div>
+        <div class="viewer-canvas">
+          <div class="viewer-status">Loading…</div>
+        </div>
+        <noscript>
+          <img src="static/images/path.webp" alt="Planned trajectories in the Forest, Stonehenge, Statues and Pavilion scenes">
+        </noscript>
+        <figcaption class="figure-caption">
+          All 20 collision-free trajectories planned by Collision Rendering in each scene, shown on the ground-truth mesh.
+          The tube radius equals the collision-sphere radius. Green and red spheres mark starts and goals.
+          Drag to orbit, right-drag to pan, and scroll to zoom.
+        </figcaption>
+      </figure>
+      <div class="content has-text-justified">
+        <p>
+          Across 4 scenes × 20 start–goal queries on an RTX 5080, Collision Rendering is the only method whose trajectories are
+          ground-truth collision-free in <strong>all 80 queries</strong>.
+          It plans in <strong>0.40–0.88 s</strong> on average and needs no map preprocessing, while the radiance-field baselines spend 4.5–22.6 s building their maps first.
+          Its paths are also among the shortest in every scene.
+        </p>
+      </div>
+      <div class="table-container">
+        <table class="table is-fullwidth is-narrow results-table">
+          <caption>Collision-free success rate (%). A run succeeds if planning completes and the trajectory has no ground-truth collision.</caption>
+          <thead>
+            <tr><th>Method</th><th>Forest</th><th>Pavilion</th><th>Statues</th><th>Stonehenge</th></tr>
+          </thead>
+          <tbody>
+            <tr class="is-ours"><td>Ours</td><td><strong>100</strong></td><td><strong>100</strong></td><td><strong>100</strong></td><td><strong>100</strong></td></tr>
+            <tr><td>OctoMap</td><td>80</td><td><strong>100</strong></td><td>95</td><td>90</td></tr>
+            <tr><td>Mesh</td><td>70</td><td><strong>100</strong></td><td><strong>100</strong></td><td>90</td></tr>
+            <tr><td>Splat-Nav</td><td>75</td><td>95</td><td>95</td><td>90</td></tr>
+            <tr><td>NeRF-Nav</td><td>20</td><td>65</td><td>25</td><td>35</td></tr>
+            <tr><td>CATNIPS</td><td>65</td><td>95</td><td><strong>100</strong></td><td>70</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="columns is-vcentered">
+        <div class="column is-half">
+          <img src="static/images/timing_box.webp" alt="Search and optimization time per method, colored by scene" loading="lazy">
+        </div>
+        <div class="column is-half">
+          <div class="table-container">
+            <table class="table is-fullwidth is-narrow results-table">
+              <caption>Map preprocessing time (s), mean over 20 runs.</caption>
+              <thead>
+                <tr><th>Method</th><th>Forest</th><th>Pavilion</th><th>Statues</th><th>Stonehenge</th></tr>
+              </thead>
+              <tbody>
+                <tr class="is-ours"><td>Ours</td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td></tr>
+                <tr><td>Splat-Nav</td><td>5.31</td><td>5.26</td><td>7.99</td><td>5.43</td></tr>
+                <tr><td>NeRF-Nav</td><td>4.67</td><td>4.54</td><td>5.59</td><td>4.71</td></tr>
+                <tr><td>CATNIPS</td><td>5.03</td><td>6.92</td><td>22.60</td><td>5.45</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="figure-caption">Left: search plus optimization time per method, colored by scene.</p>
+        </div>
+      </div>
+
+      <!-- Ablation -->
+      <h3 class="title is-4">The collision cost buys clearance</h3>
+      <div class="content has-text-justified">
+        <p>
+          With the same search and optimizer settings, turning on the rendered collision cost raises the mean clearance by
+          <strong>7.2, 1.7, 24.1, and 7.5 mm</strong> in Forest, Pavilion, Statues, and Stonehenge (all <em>p</em> &lt; 0.01),
+          and the minimum clearance by up to <strong>61.1 mm</strong>, while every trajectory stays collision-free.
+        </p>
+      </div>
+
+      <!-- Real world -->
+      <h3 class="title is-4">From phone photos to a real flight</h3>
+      <div class="content has-text-justified">
+        <p>
+          We captured a room with a standard mobile phone, trained an SVR on the images, and planned 68 start–goal queries for a Crazyflie 2.1 drone tracked by motion capture.
+          <strong>61 of 68 queries (89.7%) produced a collision-free trajectory and none produced a colliding one.</strong>
+          The remaining 7 goals lie near the edge of the captured region, where the checker conservatively marks them as occupied.
+        </p>
+      </div>
+      <div class="columns">
+        <div class="column is-half">
+          <video class="result-video" poster="static/videos/realworld_flight_1_poster.jpg" autoplay muted loop playsinline controls preload="metadata">
+            <source src="static/videos/realworld_flight_1.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="column is-half">
+          <video class="result-video" poster="static/videos/realworld_flight_2_poster.jpg" autoplay muted loop playsinline controls preload="metadata">
+            <source src="static/videos/realworld_flight_2.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <p class="figure-caption">Crazyflie 2.1 flights along planned trajectories (2× speed).</p>
+      <figure class="figure">
+        <img src="static/images/realworld.webp" alt="Real-world demonstration: planned paths, executed flight, and planning outcomes" loading="lazy">
+        <figcaption class="figure-caption">(a) Planned paths in the SVR reconstructed from phone images. (b) Executed flight under motion capture. (c) Planning outcomes over all 68 start–goal pairs.</figcaption>
+      </figure>
+
+      <!-- Arm -->
+      <h3 class="title is-4">Extends to articulated robot arms</h3>
+      <div class="content has-text-justified">
+        <p>
+          With a UR10e arm covered by 17 collision spheres and planned with RRT-Connect,
+          Collision Rendering succeeds in <strong>100%</strong> and <strong>98%</strong> of 50 shelf-reaching trials
+          for the out–in and in–out–in tasks, and records no ground-truth collisions.
+          Mean planning time is 7.0 s and 20.7 s for the two tasks.
+        </p>
+      </div>
+      <figure class="figure">
+        <video class="result-video" poster="static/videos/arm_shelf_poster.jpg" autoplay muted loop playsinline controls preload="metadata">
+          <source src="static/videos/arm_shelf.mp4" type="video/mp4">
+          <img src="static/images/arm_path.webp" alt="UR10e arm trajectories for the out-in and in-out-in shelf tasks">
+        </video>
+        <figcaption class="figure-caption">
+          UR10e trajectories planned by Collision Rendering for the out–in and in–out–in shelf tasks (the median-length successful trial of each).
+          Faint arms mark the start and goal poses, and the trail traces the end effector.
+        </figcaption>
+      </figure>
+
+      <!-- TODO: add simulation rollout videos when available
+      <div class="columns">
+        <div class="column"><video class="result-video" autoplay muted loop playsinline controls><source src="static/videos/sim_rollout.mp4" type="video/mp4"></video></div>
+      </div>
+      -->
+    </div>
+  </section>
+
+  <!-- ============ BibTeX ============ -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <div class="bibtex-header">
@@ -480,41 +451,33 @@
           <span class="copy-text">Copy</span>
         </button>
       </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
+      <!-- TODO: update journal fields after acceptance -->
+      <pre id="bibtex-code"><code>@article{yoon2026collision,
+  title   = {Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields with Risk-Bounded Collision Checking},
+  author  = {Yoon, Byoungkwon and Lee, Han Gyeom and Lee, Hojun and Sim, Yuseop and Bae, Daniel Sungwoo and Jun, Martin Byung-Guk},
+  journal = {arXiv preprint arXiv:2611.31658},
+  year    = {2026}
 }</code></pre>
     </div>
-</section>
-<!--End BibTex citation -->
+  </section>
 
+  </main>
 
   <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              School of Mechanical Engineering, Purdue University.
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
